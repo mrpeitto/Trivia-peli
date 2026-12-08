@@ -161,7 +161,10 @@ function CheckAnswer(selectedIndex, questionData) {
     var answerButtons = document.querySelectorAll(".answerButton");
     answerButtons.forEach((button) => {
         button.disabled = true;
+        button.classList.add("wrong")
     });
+    answerButtons[questionData.correctAnswer].classList.remove("wrong")
+    answerButtons[questionData.correctAnswer].classList.add("correct")
     if (selectedIndex == questionData.correctAnswer) {
         feedbackElement.innerHTML = "Vastasit oikein!"
         gameState.player.collectedCategories.add(questionData.category);

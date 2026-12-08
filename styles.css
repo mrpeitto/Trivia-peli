@@ -91,3 +91,30 @@ place-items: center;
     right: 0.2rem;
     bottom: 0.2rem;
 }
+
+.question-panel {
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+.question-text {
+    color: #000000;
+}
+
+.answerButton {
+    border-radius: 1rem;
+    border: 0.2rem solid black;
+}
+
+.question-answers {
+    display: grid;
+
+}
+
+.wrong {
+    background: #c60909;
+}
+
+.correct {
+    background: rgb(0, 209, 0);
+}
